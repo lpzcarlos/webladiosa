@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Política de cookies — Sesimbra & Coffee',
+  title: 'Política de cookies — La Diosa Churreria',
   robots: 'noindex, nofollow'
 }
 
@@ -10,7 +10,7 @@ export default function CookiesPage() {
     <div className="w-full bg-sand min-h-screen pt-32 pb-20">
       <div className="max-w-3xl mx-auto px-6 lg:px-8 format max-w-none text-espresso">
         <h1 className="font-serif text-[40px] mb-8">Política de cookies</h1>
-        
+
         <div className="font-sans text-[16px] leading-[1.7] space-y-6 text-espresso/90">
           <div>
             <h2 className="font-bold mb-2">1. ¿Qué son las cookies?</h2>

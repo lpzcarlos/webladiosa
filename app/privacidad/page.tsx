@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Política de privacidad — Sesimbra & Coffee',
+  title: 'Política de privacidad — La Diosa Churreria',
   robots: 'noindex, nofollow'
 }
 
@@ -10,11 +10,11 @@ export default function PrivacidadPage() {
     <div className="w-full bg-sand min-h-screen pt-32 pb-20">
       <div className="max-w-3xl mx-auto px-6 lg:px-8 format max-w-none text-espresso">
         <h1 className="font-serif text-[40px] mb-8">Política de privacidad</h1>
-        
+
         <div className="font-sans text-[16px] leading-[1.7] space-y-6 text-espresso/90">
           <div>
             <h2 className="font-bold mb-2">1. Responsable del tratamiento</h2>
-            <p>Sesimbra & Coffee · Plaza Mar Caribe, s/n · 28820 Coslada, Madrid · info@sesimbracoffee.es</p>
+            <p>La Diosa · Calle Méjico 16, 28823 Coslada, Madrid</p>
           </div>
 
           <div>
@@ -34,12 +34,12 @@ export default function PrivacidadPage() {
 
           <div>
             <h2 className="font-bold mb-2">5. Derechos del usuario</h2>
-            <p>Tienes derecho a acceder, rectificar, suprimir, oponerte y limitar el tratamiento de tus datos. Puedes ejercerlos escribiendo a info@sesimbracoffee.es.</p>
+            <p>Tienes derecho a acceder, rectificar, suprimir, oponerte y limitar el tratamiento de tus datos. Puedes ejercerlos escribiendo a info@ladiosa.com
           </div>
 
           <div>
             <h2 className="font-bold mb-2">6. Modificaciones</h2>
-            <p>Sesimbra & Coffee se reserva el derecho a modificar esta política. Se recomienda revisarla periódicamente.</p>
+            <p>La Diosa Churreria se reserva el derecho a modificar esta política. Se recomienda revisarla periódicamente.</p>
           </div>
         </div>
       </div>
