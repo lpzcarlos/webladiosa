@@ -9,8 +9,6 @@ const images = [
   { src: '/images/galeria/galeria2.png', alt: 'Bagel, queso crema, salmon ahumado, rucula' },
   { src: '/images/galeria/galeria3.png', alt: 'Hogaza, huevo y aguacate' },
   { src: '/images/galeria/galeria4.png', alt: 'Tortitas, salsa lotus' },
-  { src: '/images/galeria/galeria5.png', alt: 'Tarta de zanahoria' },
-  { src: '/images/galeria/galeria6.png', alt: 'Tarta de queso' },
 ];
 
 export default function Galeria() {
@@ -46,7 +44,7 @@ export default function Galeria() {
     <section id="galeria" className="w-full bg-sand py-20 lg:py-28 relative overflow-hidden border-t border-espresso/15">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 mb-12">
         <h2 className="font-serif text-[32px] md:text-[40px] text-center text-espresso">
-          Así se come en Sesimbra
+          Así se come en La Diosa
         </h2>
       </div>
 
@@ -83,7 +81,7 @@ export default function Galeria() {
           {images.map((img, idx) => (
             <div
               key={idx}
-              className="relative flex-none w-[85%] md:w-[45%] lg:w-[31%] aspect-[4/3] snap-center rounded-[8px] overflow-hidden group/item cursor-grab active:cursor-grabbing"
+              className="relative flex-none w-[85%] md:w-[45%] lg:w-[31%] aspect-[3/4] snap-center rounded-[8px] overflow-hidden group/item cursor-grab active:cursor-grabbing"
             >
               <Image
                 src={img.src}

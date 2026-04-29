@@ -3,36 +3,31 @@ export interface Resena {
   nombre: string;
   texto: string;
   estrellas: number;
-  fuente: string;
 }
 
 export const resenas: Resena[] = [
   {
     id: 1,
-    nombre: "María G.",
-    texto: "El mejor brunch de Coslada sin duda. Las hogazas están increíbles y el café es de los mejores que he tomado. El local tiene un ambiente muy acogedor, perfecto para tomarse las mañanas con calma.",
-    estrellas: 5,
-    fuente: "Google"
+    nombre: "Diego P.",
+    texto: "Experiencia super buena, el sitio está súper bien ambientado, aunque había mucha gente. El servicio fue bueno, muy majos y no fueron lentos. Los creps están muy buenos y están bien de tamaño igual que los gofres, el batido de pistacho está buenísimo y lo mejor es el final, calidad/cantidad/precio está muy bien. Estoy seguro de que volvere.",
+    estrellas: 5
   },
   {
     id: 2,
-    nombre: "Carlos M.",
-    texto: "Descubrí Sesimbra hace unos meses y ya es mi sitio de referencia para los fines de semana. El croissant a la plancha con jamón ibérico y aguacate es una auténtica pasada. Muy buen servicio también.",
-    estrellas: 5,
-    fuente: "Google"
+    nombre: "Sabrina S.",
+    texto: "Lugar espectacular para ir a comer unos churros y porras y tomar algo. Pedimos churros, porras, pan con tomate y jamón y todo espectacular, super rico. El chocolate es riquísimo. La atención del personal es genial, nos atendieron de 10, super amables.",
+    estrellas: 5
   },
   {
     id: 3,
-    nombre: "Laura P.",
-    texto: "Un lugar especial. Se nota que cuidan mucho los ingredientes y la presentación. Los bowls de yogurt son deliciosos y el ambiente invita a quedarse. Repetiremos seguro.",
-    estrellas: 5,
-    fuente: "Google"
+    nombre: "Elena G.",
+    texto: "Hemos ido a celebrar la jubilacion de mi madre y hemos quedado muy satisfechos!! Muy amables, buen servicio y la merienda de churros y porras buenisimo!! Ademas han tenido un pedazo de detalle sorprendiendonos con unas tortitas con una vela! 100% recomendable!.",
+    estrellas: 5
   },
   {
     id: 4,
-    nombre: "Javier R.",
-    texto: "Llevaba tiempo buscando un sitio así cerca de casa. Café de especialidad de verdad, carta variada y con opciones sin gluten. El local es precioso y el equipo encantador.",
-    estrellas: 5,
-    fuente: "Google"
+    nombre: "Ion A.",
+    texto: "Un sitio muy chulo para merendar,cenar,desayunar... Nos atendieron muy bien y la jefa es muy agradable. Sitio que volveré seguro. Tienen de todo, tienen tanto que cuesta hasta elegir. Unos precios bien.",
+    estrellas: 5
   }
 ];

@@ -48,14 +48,14 @@ export default function Navbar() {
         <Link
           href="/"
           onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-          className="relative flex items-center transition-all duration-300 hover:opacity-80 scale-[3] md:scale-[3.5] origin-left"
+          className="relative flex items-center transition-all duration-300 hover:opacity-80"
         >
           <Image
-            src="/images/logopequeno.png"
-            alt="Logo Sesimbra"
+            src="/images/logoladiosa.png"
+            alt="Logo La Diosa"
             width={240}
             height={80}
-            className="object-contain h-12 w-auto md:h-16"
+            className="object-contain h-16 w-auto md:h-20"
             priority
           />
         </Link>

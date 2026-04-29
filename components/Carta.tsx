@@ -1,16 +1,36 @@
 "use client";
 
 import { useState } from 'react';
-import { tostadas } from '@/data/carta-tostadas';
-import { bagelBrioche } from '@/data/carta-bagel-brioche';
-import { croissantBowl } from '@/data/carta-croissant-bowl';
+import { churros } from '@/data/carta-churros';
+import { crepes } from '@/data/carta-crepes';
+import { combos } from '@/data/carta-combos';
 import { bebidas } from '@/data/carta-bebidas';
 
-const TABS = [
-  { id: 'tostadas', label: 'Tostadas', data: tostadas },
-  { id: 'bagel-brioche', label: 'Bagel & Brioche', data: bagelBrioche },
-  { id: 'croissant-bowl', label: 'Croissant & Bowl', data: croissantBowl },
-  { id: 'bebidas', label: 'Bebidas', data: bebidas },
+type MenuItem = {
+  nombre: string;
+  precio: number;
+  descripcion?: string;
+  popular?: boolean;
+};
+
+type MenuCategory = {
+  titulo: string;
+  subtitulo?: string;
+  items: MenuItem[];
+  nota?: string;
+};
+
+type TabData = {
+  id: string;
+  label: string;
+  data: MenuCategory[];
+};
+
+const TABS: TabData[] = [
+  { id: 'churros', label: 'Churros y Porras', data: churros as MenuCategory[] },
+  { id: 'crepes', label: 'Dulce y Salado', data: crepes as MenuCategory[] },
+  { id: 'combos', label: 'Combos', data: combos as MenuCategory[] },
+  { id: 'bebidas', label: 'Bebidas', data: bebidas as MenuCategory[] },
 ];
 
 export default function Carta() {
@@ -21,7 +41,7 @@ export default function Carta() {
   return (
     <section id="carta" className="w-full bg-sand py-20 lg:py-28 border-t border-espresso/15">
       <div className="max-w-4xl mx-auto px-6 lg:px-8">
-        
+
         {/* Header */}
         <div className="text-center mb-12">
           <h2 className="font-serif text-[32px] md:text-[40px] text-espresso mb-3">La carta</h2>
@@ -34,11 +54,10 @@ export default function Carta() {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`whitespace-nowrap px-6 py-2 rounded-full border border-espresso font-sans text-[14px] transition-colors duration-200 ${
-                activeTab === tab.id 
-                  ? 'bg-espresso text-sand' 
-                  : 'bg-transparent text-espresso hover:bg-espresso/5'
-              }`}
+              className={`whitespace-nowrap px-6 py-2 rounded-full border border-espresso font-sans text-[14px] transition-colors duration-200 ${activeTab === tab.id
+                ? 'bg-espresso text-sand'
+                : 'bg-transparent text-espresso hover:bg-espresso/5'
+                }`}
             >
               {tab.label}
             </button>
@@ -49,7 +68,7 @@ export default function Carta() {
         <div className="space-y-16 animate-in fade-in duration-500">
           {activeData.map((category, idx) => (
             <div key={idx} className="space-y-6">
-              
+
               {/* Category Header */}
               <div>
                 <h3 className="font-sans text-[13px] tracking-wider uppercase text-taupe mb-2">
@@ -65,8 +84,8 @@ export default function Carta() {
               {/* Items List */}
               <div className="flex flex-col">
                 {category.items.map((item, iIdx) => (
-                  <div 
-                    key={iIdx} 
+                  <div
+                    key={iIdx}
                     className="flex justify-between items-baseline py-4 border-b border-border/60 last:border-0 group"
                   >
                     <div className="pr-4 max-w-[80%]">

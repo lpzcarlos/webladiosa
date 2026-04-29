@@ -18,8 +18,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Sesimbra & Coffee — Desayunos, Brunch y Café de Especialidad',
-  description: 'Un rincón donde los buenos días duran más. Especialistas en café, tostadas, y repostería en Coslada.',
+  title: 'La Diosa — Churerría - Chocolatería',
+  description: 'Un lugar donde empezar bien el dia con un buen chocolate con churros.',
 };
 
 export default function RootLayout({

@@ -1,36 +1,22 @@
-import { SubcategoriaCarta } from "./carta-tostadas";
-
-export const bebidas: SubcategoriaCarta[] = [
+export const bebidas = [
   {
-    titulo: "Cafés y calientes",
+    titulo: "Chocolates",
     items: [
-      { nombre: "Café natural", precio: 1.60 },
-      { nombre: "Capuccino", precio: 3.00 },
-      { nombre: "Bombón", precio: 2.50 },
-      { nombre: "Colacao", precio: 2.00 },
-      { nombre: "Té", precio: 1.80 }
+      { nombre: "Vaso de Chocolate", precio: 3.50, descripcion: "Vaso individual de chocolate." },
+      { nombre: "Medio Litro de Chocolate", precio: 8.50, descripcion: "Medio litro de chocolate. Ideal para compartir." },
+      { nombre: "Litro de Chocolate", precio: 14.00, descripcion: "1 litro de chocolate a la taza." }
     ]
   },
   {
-    titulo: "Frías y zumos",
+    titulo: "Smoothies",
     items: [
-      { nombre: "Zumo de naranja natural", precio: 2.50 },
-      { nombre: "Smoothies", precio: 4.50 },
-      { nombre: "Zumos: piña, naranja o melocotón", precio: 2.50 }
+      { nombre: "Smoothie", precio: 6.50, descripcion: "Hazlo a tu gusto con hasta 3 ingredientes. Elige tu smoothie con zumo o leche." }
     ]
   },
   {
-    titulo: "Cervezas y refrescos",
+    titulo: "Batidos de Helado",
     items: [
-      { nombre: "Caña Estrella Galicia", precio: 2.00 },
-      { nombre: "Doble Estrella Galicia", precio: 2.80 },
-      { nombre: "Tercio Estrella Galicia", precio: 2.80 },
-      { nombre: "Tercio 0,0% tostada Estrella Galicia", precio: 2.80 },
-      { nombre: "Tercio 1906", precio: 3.50 },
-      { nombre: "Jarra Estrella Galicia", precio: 3.50 },
-      { nombre: "Refrescos", precio: 3.00 },
-      { nombre: "Copa de vino", precio: 3.00 },
-      { nombre: "Tinto de verano", precio: 3.50 }
+      { nombre: "Batido de Helado", precio: 6.50, descripcion: "Con leche o zumo." }
     ]
   }
 ];

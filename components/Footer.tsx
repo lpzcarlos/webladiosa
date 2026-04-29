@@ -7,13 +7,13 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col items-center text-center">
 
         {/* Logo */}
-        <Link href="/" className="hover:opacity-80 transition-opacity mb-8 md:mb-12 mt-4 md:mt-6 block scale-[3] md:scale-[3.5]">
+        <Link href="/" className="hover:opacity-80 transition-opacity mb-8 md:mb-12 mt-4 md:mt-6 block">
           <Image
-            src="/images/logopequeno.png"
-            alt="Logo Sesimbra"
+            src="/images/logoladiosa.png"
+            alt="Logo La Diosa"
             width={320}
             height={100}
-            className="object-contain h-16 md:h-20 w-auto"
+            className="object-contain h-20 md:h-24 w-auto"
           />
         </Link>
 
@@ -37,11 +37,11 @@ export default function Footer() {
 
         {/* Social */}
         <a
-          href="https://instagram.com/sesimbra_coffee"
+          href="https://instagram.com/ladiosachurreria"
           target="_blank"
           rel="noopener noreferrer"
           className="text-espresso/60 hover:text-espresso transition-colors mb-6"
-          aria-label="Instagram de Sesimbra & Coffee"
+          aria-label="Instagram de La Diosa Churrería"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -52,7 +52,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <p className="font-sans text-[10px] text-espresso/50">
-          © {new Date().getFullYear()} Sesimbra & Coffee. Todos los derechos reservados.
+          © {new Date().getFullYear()} La Diosa Churrería. Todos los derechos reservados.
         </p>
 
       </div>
