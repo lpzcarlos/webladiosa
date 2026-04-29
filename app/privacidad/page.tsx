@@ -34,7 +34,7 @@ export default function PrivacidadPage() {
 
           <div>
             <h2 className="font-bold mb-2">5. Derechos del usuario</h2>
-            <p>Tienes derecho a acceder, rectificar, suprimir, oponerte y limitar el tratamiento de tus datos. Puedes ejercerlos escribiendo a info@ladiosa.com
+            <p>Tienes derecho a acceder, rectificar, suprimir, oponerte y limitar el tratamiento de tus datos. Puedes ejercerlos escribiendo a info@ladiosa.com</p>
           </div>
 
           <div>
